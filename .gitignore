@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.chainlit/
+.chainlit.db
+.data/
+qdrant_storage/
+*.log
+work_dir/
