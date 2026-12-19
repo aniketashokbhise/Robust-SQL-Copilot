@@ -23,20 +23,8 @@
 ### **How to Run the Project**
 
 ```bash
-git clone https://github.com/mahemudborgave/Robust-SQL-Copilot.git
+git clone https://github.com/aniketashokbhise/Robust-SQL-Copilot.git
 cd Robust-SQL-Copilot
-```
-
-### **1.Clone the Repository:**
-
-```bash
-git clone https://github.com/mahemud/Robust-SQL-Copilot.git
-cd Robust-SQL-Copilot
-```
-
-### **2.Run the Services with Docker Compose:**
-```bash
-docker-compose up
 ```
 
 Access the Interface: Open your browser and go to http://localhost:8080 to start interacting with the SQL Copilot.
