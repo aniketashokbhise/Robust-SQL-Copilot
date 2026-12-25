@@ -266,16 +266,6 @@ These examples require the corresponding tables and columns to exist in your dat
 - Cloud deployment
 - Advanced SQL query optimization
 
-## 👨‍💻 Maintainer
-
-**Aniket Bhise**
-
-- GitHub: [aniketashokbhise](https://github.com/aniketashokbhise)
-
-## 🙏 Acknowledgements
-
-Thanks to the original open-source project contributors and the developers of Python, Chainlit, Jupyter, Qdrant, and the AI technologies used in this project.
-
 ---
 
 ⭐ If you find this project useful, consider giving the repository a star!
